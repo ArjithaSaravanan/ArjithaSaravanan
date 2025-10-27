@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there, I'm Arjitha Saravanan👋
+
+I'm a backend-leaning software engineer who loves learning, experimenting and building things that solve real problems. While Java and backend development are my foundation, I'm actively exploring the broader engineering world, Frontend, Cloud, DevOps, Linux and modern distributed systems. I enjoy picking up new tools and deepening my understanding of how systems work end-to-end.
+
+## About Me
+- 👨‍💻 Strong foundation in **Backend Development**
+- 🌱 Actively learning: **Linux, Cloud, DevOps, React, Distributed Systems**
+- 👯 Open to collaborating on **Backend or Frontend**
+- 🚀 Goal: Become a verstaile Engineer who can contribute across the stack
 
 <!--
 **ArjithaSaravanan/ArjithaSaravanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
